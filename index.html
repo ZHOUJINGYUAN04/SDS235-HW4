@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>World Development Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="d3.v7.min.js"></script>
+</head>
+<body>
+  <h1>World Development Explorer</h1>
+  <p class="subtitle">
+    Explore world GDP, life expectancy, population, and other indicators.
+  </p>
+
+  <div class="controls">
+    <div class="control-group">
+      <label for="variable-select">Choose variable:</label>
+      <select id="variable-select"></select>
+    </div>
+
+    <div class="control-group">
+      <label for="region-select">Choose region:</label>
+      <select id="region-select">
+        <option value="All">All Regions</option>
+      </select>
+    </div>
+
+    <div class="control-group">
+      <label for="country-search">Search country:</label>
+      <input
+        type="text"
+        id="country-search"
+        placeholder="Type a country name..."
+      />
+    </div>
+  </div>
+
+  <p class="instructions">
+    Hover over a country to preview data. Click a country on the map or bar chart
+    to view all available information. Use the region filter and search box to focus
+    on specific places.
+  </p>
+
+  <div id="container">
+    <div id="map-panel">
+      <h2>World Map</h2>
+      <svg id="map"></svg>
+    </div>
+
+    <div id="right-panel">
+      <div id="chart-panel">
+        <h2>Top Countries</h2>
+        <svg id="barchart"></svg>
+      </div>
+
+      <div id="details-panel">
+        <h2>Country Details</h2>
+        <div id="country-details">
+          <p class="placeholder">
+            Click a country to see all information from the dataset.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tooltip"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>

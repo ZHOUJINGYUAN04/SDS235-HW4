@@ -1,0 +1,177 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 14px;
+}
+
+.instructions {
+    text-align: center;
+    color: #444;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+select,
+input {
+    padding: 8px 10px;
+    font-size: 14px;
+    min-width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 2100px;
+    margin: auto;
+}
+
+#map-panel,
+#chart-panel,
+#details-panel {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+#right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#map {
+    width: 1200px;
+    height: 650px;
+    background: #fafafa;
+}
+
+#barchart {
+    width: 760px;
+    height: 420px;
+    background: #fafafa;
+}
+
+#details-panel {
+    width: 760px;
+    min-height: 220px;
+    background: white;
+}
+
+.country {
+    stroke: white;
+    stroke-width: 0.6;
+}
+
+.country:hover {
+    stroke: black;
+    stroke-width: 1.3;
+    cursor: pointer;
+}
+
+.country.selected {
+    stroke: #111;
+    stroke-width: 2.4;
+}
+
+.country.dimmed {
+    opacity: 0.25;
+}
+
+.bar {
+    cursor: pointer;
+}
+
+.bar:hover {
+    opacity: 0.82;
+}
+
+.bar.selected {
+    stroke: #111;
+    stroke-width: 2;
+}
+
+.bar.dimmed {
+    opacity: 0.35;
+}
+
+#tooltip {
+    position: absolute;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 12px;
+    pointer-events: none;
+    opacity: 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+#country-details table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+#country-details th,
+#country-details td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid #e6e6e6;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+#country-details th {
+    width: 42%;
+    color: #333;
+    background: #fafafa;
+}
+
+.placeholder {
+    color: #666;
+    margin: 0;
+}
+
+.details-title {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+}
+
+.legend-label {
+    font-size: 12px;
+    fill: #333;
+}
