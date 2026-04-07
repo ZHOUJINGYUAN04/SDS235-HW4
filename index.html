@@ -9,7 +9,8 @@
 <body>
   <h1>World Development Explorer</h1>
   <p class="subtitle">
-    Explore world GDP, life expectancy, population, and other indicators.
+    A geospatial visual analytics tool for comparing development indicators across countries and regions.
+    Use the choropleth map to identify geographic patterns, and the bar chart to rank countries by any indicator.
   </p>
 
   <div class="controls">
@@ -25,36 +26,48 @@
       </select>
     </div>
 
-    <div class="control-group">
+    <div class="control-group search-group">
       <label for="country-search">Search country:</label>
-      <input
-        type="text"
-        id="country-search"
-        placeholder="Type a country name..."
-      />
+      <div class="search-row">
+        <div style="position:relative; flex:1;">
+          <input
+            type="text"
+            id="country-search"
+            placeholder="Type a country name..."
+            autocomplete="off"
+          />
+          <ul id="search-suggestions"></ul>
+        </div>
+        <button id="search-btn">Go</button>
+      </div>
+    </div>
+
+    <div class="control-group">
+      <label>&nbsp;</label>
+      <button id="clear-btn">Clear Selection</button>
     </div>
   </div>
 
   <p class="instructions">
-    Hover over a country to preview data. Click a country on the map or bar chart
-    to view all available information. Use the region filter and search box to focus
-    on specific places.
+    <strong>Geospatial analysis:</strong> The choropleth map encodes the selected variable by color intensity — darker blue = higher value.
+    Hover over any country to see its value. Click a country on the map or bar to view full details.
+    Use the region filter or search box to focus on specific areas. Click <em>Clear Selection</em> to reset.
   </p>
 
   <div id="container">
     <div id="map-panel">
-      <h2>World Map</h2>
+      <h2>World Map (Choropleth)</h2>
       <svg id="map"></svg>
     </div>
 
     <div id="right-panel">
       <div id="chart-panel">
-        <h2>Top Countries</h2>
+        <h2>Top Countries Bar Chart</h2>
         <svg id="barchart"></svg>
       </div>
 
       <div id="details-panel">
-        <h2>Country Details</h2>
+        <h2>Country Details Panel</h2>
         <div id="country-details">
           <p class="placeholder">
             Click a country to see all information from the dataset.
@@ -62,6 +75,16 @@
         </div>
       </div>
     </div>
+  </div>
+
+  <div id="geo-analysis-note">
+    <h3>Geospatial Analysis Support</h3>
+    <ul>
+      <li>The choropleth map encodes development indicators spatially — darker blue means a higher value — revealing geographic clusters and regional disparities at a glance.</li>
+      <li>The region filter narrows the map and bar chart to a single continent, enabling focused spatial comparison.</li>
+      <li>The linked bar chart ranks countries within the filtered region by the chosen variable, making it easy to identify top and bottom performers.</li>
+      <li>Clicking a country highlights it across both views and opens the full details panel, supporting drill-down geospatial analysis.</li>
+    </ul>
   </div>
 
   <div id="tooltip"></div>

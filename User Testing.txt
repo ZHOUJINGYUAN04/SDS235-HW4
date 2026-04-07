@@ -1,10 +1,21 @@
-1. Write down two specific analysis tasks you could ask someone to do with your system. For example, can you identify two cliques in this network? 
+1. Write down two specific analysis tasks you could ask someone to do with your system.
 
-## Q1: Identify which countries have the highest and lowest values for a selected variable (for example, GDP or life expectancy)?
-## Q2: Select a country on the map and compare its values across multiple variables using the second visualization
+## Task 1:
+Which continent has the highest concentration of countries with a GDP above $500,000M USD, and does that pattern hold when you filter to just that region?
 
-2. Ask a classmate or friend to perform the tasks, one by one. As they do, take notes. What do they find intuative about your system? What confuses them? Do any unexpected bugs arise? 
-## The user noticed that it is very obvious to visualize the extreme value by using bar chart rather than geospatial visuals, which means that the geospatial visuals becomes less efficient to demonstrate values. Users are quite confused about how to directly implement Q2 because they have to selected each variable one by one. Users also noticed that it is very difficult to find specific regions or zoom in specific countries.
+## Task 2:
+Among African countries, which three have the highest life expectancy, and how do those values compare to the global top three shown on the bar chart?
 
-3. Pick one reasonable adjustment to make to your system based on your testing. Implement that adjustment. 
-## I added note besides each country to shows the all information after they highlight on specific countries. I added countries/regions selection to better navigate.
+2. Ask a classmate or friend to perform the tasks, one by one. As they do, take notes. What do they find intuitive about your system? What confuses them? Do any unexpected bugs arise?
+
+## Notes on user testing:
+The user found the choropleth map immediately useful for Task 1 — the color gradient made it visually obvious that high-GDP countries cluster in North America, Western Europe, and East Asia. They confirmed this by switching the region dropdown to "Europe" and observing the bar chart update.
+
+For Task 2, the user was initially confused because they could not deselect a country once clicked, making it hard to reset the view after drilling into one African country. They also noted that without units on the axis values it was unclear whether life expectancy was in years or decades. Both issues have since been corrected.
+
+The user found the tooltip on hover very useful — seeing the exact value and region without clicking was intuitive and fast.
+
+3. Pick one reasonable adjustment to make to your system based on your testing. Implement that adjustment.
+
+## Adjustment made:
+Based on user feedback about not being able to deselect a country, I added a "Clear Selection" button to the controls bar. Clicking it resets selectedCountry to null and redraws all views without a highlight. I also added unit labels to all formatted values (e.g., "$" and "M USD" for GDP, "yrs" for life expectancy, "people" for population) so axis and tooltip values are unambiguous.

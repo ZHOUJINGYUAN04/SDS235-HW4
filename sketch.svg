@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" font-family="Arial, sans-serif">
+  <!-- Background -->
+  <rect width="900" height="600" fill="#f9f9f9" stroke="#ccc"/>
+
+  <!-- Title -->
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">World Development Explorer — Layout Sketch</text>
+
+  <!-- Controls bar -->
+  <rect x="20" y="50" width="860" height="44" fill="#e8e8e8" ,stroke="#999" rx="4"/>
+  <text x="30" y="68" font-size="11" fill="#444">[ Variable dropdown ]</text>
+  <text x="220" y="68" font-size="11" fill="#444">[ Region dropdown ]</text>
+  <text x="410" y="68" font-size="11" fill="#444">[ Country search box ]</text>
+  <text x="640" y="68" font-size="11" fill="#444">[ Clear Selection button ]</text>
+  <text x="30" y="84" font-size="10" fill="#777">Interaction 1: filter by variable/region/search</text>
+
+  <!-- Map panel -->
+  <rect x="20" y="110" width="560" height="360" fill="#dde8f5" stroke="#555" stroke-width="1.5" rx="4"/>
+  <text x="300" y="135" text-anchor="middle" font-size="14" font-weight="bold">World Map (Choropleth)</text>
+  <text x="300" y="155" text-anchor="middle" font-size="11" fill="#333">Color encodes selected variable (sequential blues)</text>
+  <!-- Fake world outline -->
+  <ellipse cx="300" cy="265" rx="240" ry="110" fill="#aac8e8" stroke="#336699" stroke-width="0.8"/>
+  <text x="300" y="268" text-anchor="middle" font-size="10" fill="#224">countries colored by value intensity</text>
+  <!-- Legend sketch -->
+  <rect x="380" y="415" width="160" height="12" fill="url(#grad)" stroke="#aaa"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" x2="100%">
+      <stop offset="0%" stop-color="#deebf7"/>
+      <stop offset="100%" stop-color="#084594"/>
+    </linearGradient>
+  </defs>
+  <text x="380" y="445" font-size="10" fill="#333">min value</text>
+  <text x="540" y="445" text-anchor="end" font-size="10" fill="#333">max value</text>
+  <text x="380" y="408" font-size="10" font-weight="bold" fill="#333">Legend: [Variable name + unit]</text>
+  <rect x="380" y="450" width="12" height="12" fill="#ccc" stroke="#aaa"/>
+  <text x="396" y="461" font-size="10" fill="#333">No data</text>
+  <!-- Interaction note -->
+  <text x="25" y="468" font-size="10" fill="#777">Interaction 2: hover tooltip (shows country, region, value with unit)</text>
+  <text x="25" y="482" font-size="10" fill="#777">Interaction 3: click to select / highlight country</text>
+
+  <!-- Bar chart panel -->
+  <rect x="600" y="110" width="280" height="240" fill="#eef3e8" stroke="#555" stroke-width="1.5" rx="4"/>
+  <text x="740" y="130" text-anchor="middle" font-size="13" font-weight="bold">Top Countries Bar Chart</text>
+  <text x="740" y="146" text-anchor="middle" font-size="10" fill="#444">Bars colored by value (same scale as map)</text>
+  <!-- Fake bars -->
+  <rect x="680" y="158" width="160" height="14" fill="#084594"/>
+  <rect x="680" y="176" width="130" height="14" fill="#2171b5"/>
+  <rect x="680" y="194" width="105" height="14" fill="#4292c6"/>
+  <rect x="680" y="212" width="85"  height="14" fill="#6baed6"/>
+  <rect x="680" y="230" width="68"  height="14" fill="#9ecae1"/>
+  <rect x="680" y="248" width="50"  height="14" fill="#c6dbef"/>
+  <text x="625" y="170" font-size="9" fill="#222">Country A</text>
+  <text x="625" y="188" font-size="9" fill="#222">Country B</text>
+  <text x="625" y="206" font-size="9" fill="#222">Country C</text>
+  <text x="625" y="224" font-size="9" fill="#222">Country D</text>
+  <text x="625" y="242" font-size="9" fill="#222">Country E</text>
+  <text x="625" y="260" font-size="9" fill="#222">Country F</text>
+  <!-- X-axis label -->
+  <line x1="680" y1="270" x2="848" y2="270" stroke="#666"/>
+  <text x="764" y="285" text-anchor="middle" font-size="9" fill="#555">[Variable] (unit)</text>
+  <text x="605" y="310" font-size="10" fill="#777">Interaction 4: click bar to select country</text>
+  <text x="605" y="324" font-size="10" fill="#777">Interaction 5: hover bar for tooltip</text>
+
+  <!-- Details panel -->
+  <rect x="600" y="365" width="280" height="105" fill="#fdf6e3" stroke="#555" stroke-width="1.5" rx="4"/>
+  <text x="740" y="385" text-anchor="middle" font-size="13" font-weight="bold">Country Details Panel</text>
+  <text x="610" y="402" font-size="10" fill="#333">Field            Value</text>
+  <line x1="610" y1="407" x2="870" y2="407" stroke="#ccc"/>
+  <text x="610" y="420" font-size="10" fill="#555">GDP              $X,XXX,XXXM USD</text>
+  <text x="610" y="434" font-size="10" fill="#555">Life Expectancy  XX.X yrs</text>
+  <text x="610" y="448" font-size="10" fill="#555">Population       X,XXX,XXX people</text>
+  <text x="610" y="462" font-size="10" fill="#555">Region           [region name]</text>
+
+  <!-- Geospatial analysis note -->
+  <rect x="20" y="488" width="860" height="90" fill="#fffbe6" stroke="#e6c800" rx="4"/>
+  <text x="30" y="508" font-size="12" font-weight="bold" fill="#555">Geospatial Analysis Support:</text>
+  <text x="30" y="525" font-size="11" fill="#333">• Choropleth map encodes development indicators spatially → reveals geographic clusters and disparities</text>
+  <text x="30" y="541" font-size="11" fill="#333">• Region filter narrows view to a continent for focused comparison</text>
+  <text x="30" y="557" font-size="11" fill="#333">• Linked bar chart ranks countries within the filtered region by the chosen variable</text>
+  <text x="30" y="573" font-size="11" fill="#333">• Country details panel gives full data context after spatial selection</text>
+</svg>
+

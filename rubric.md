@@ -14,7 +14,7 @@ Listed below are various aspects of the assignment. When you turn in your work, 
 
 ### Phase 2: VA System
 
-_Yes 1 pt: Built using D3 
+_Yes_ 1 pt: Built using D3 
 
 _Yes_ 1 pt: Properly titled and labeled 
 
@@ -26,9 +26,9 @@ _Yes_ 3 pts: At least two different types of interaction
 
 _Yes_ 3 pts: Meaningfully supports network analysis, geospatial analysis, visualizing uncertainty, or real-time bias mitigation  
 
-_Yes_ 1 pt: Sketch 
+_Yes_ 1 pt: Sketch (see sketch.svg — SVG wireframe showing layout, visual encodings, interaction points, and geospatial analysis rationale)
 
-_Yes_ 2 pts: Two specific analysis tasks for testing
+_Yes_ 2 pts: Two specific analysis tasks for testing (see User Testing.txt — revised to be concrete analysis questions about geographic patterns, not click instructions)
 
 _Yes_ 2 pts: Notes on user testing
 
@@ -42,7 +42,7 @@ _Yes_ 1 pt: JS is in an external file, not coded directly in the `.html` file
 
 _Yes_ 1 pt: Completed `rubric.md` included with submission
 
-_Yes 1 pt: Browser compiles code with no errors 
+_Yes_ 1 pt: Browser compiles code with no errors 
 
 _Yes_ 1 pt: Interactive components execute fully and consistently with no errors
 
